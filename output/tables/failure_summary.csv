@@ -1,0 +1,9 @@
+,failure_type,count,percentage
+0,Logical Errors,161,45.73863636363637
+1,Compilation Errors,75,21.306818181818183
+2,Runtime Errors,31,8.806818181818182
+3,Semantic Errors,30,8.522727272727272
+4,Other,29,8.238636363636363
+5,Security Errors,14,3.977272727272727
+6,Resource Errors,10,2.840909090909091
+7,Syntax Errors,2,0.5681818181818182

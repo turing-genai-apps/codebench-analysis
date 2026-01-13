@@ -1,0 +1,22 @@
+,failure_taxonomy_l1,failure_taxonomy_l2,count,pct_of_l1,pct_of_total
+10,Compilation Errors,Unresolved References,27,36.0,7.670454545454546
+11,Compilation Errors,Type Mismatch,24,32.0,6.8181818181818175
+12,Compilation Errors,Missing Header / Import,23,30.666666666666664,6.534090909090909
+13,Compilation Errors,Duplicate Definitions,1,1.3333333333333335,0.2840909090909091
+0,Logical Errors,Wrong Algorithmic Logic,144,89.44099378881988,40.909090909090914
+1,Logical Errors,Incorrect Conditionals,9,5.590062111801243,2.556818181818182
+2,Logical Errors,Misplaced Calculations,5,3.1055900621118013,1.4204545454545454
+3,Logical Errors,Infinite Loops,3,1.8633540372670807,0.8522727272727272
+14,Resource Errors,Deadlock,5,50.0,1.4204545454545454
+15,Resource Errors,Race Conditions,4,40.0,1.1363636363636365
+16,Resource Errors,Stack Overflow,1,10.0,0.2840909090909091
+5,Runtime Errors,Null / None Reference,17,54.83870967741935,4.829545454545454
+6,Runtime Errors,Type Casting Errors,8,25.806451612903224,2.272727272727273
+7,Runtime Errors,Memory Access Violation,3,9.67741935483871,0.8522727272727272
+8,Runtime Errors,Index Out of Bounds,2,6.451612903225806,0.5681818181818182
+9,Runtime Errors,Division by Zero,1,3.225806451612903,0.2840909090909091
+4,Security Errors,Improper Input Validation,14,100.0,3.977272727272727
+17,Semantic Errors,Misunderstood Constructs,17,56.666666666666664,4.829545454545454
+18,Semantic Errors,Wrong Function Usage,13,43.333333333333336,3.6931818181818183
+19,Syntax Errors,Incorrect Indentation,1,50.0,0.2840909090909091
+20,Syntax Errors,Invalid Token / Character,1,50.0,0.2840909090909091

@@ -1,0 +1,7 @@
+language,Compilation Errors,Logical Errors,Other,Resource Errors,Runtime Errors,Security Errors,Semantic Errors,Syntax Errors,All
+C++,28,31,0,1,4,5,4,0,73
+Go,16,26,5,8,7,0,1,0,63
+Java,23,35,13,0,2,0,2,0,75
+JavaScript,5,25,11,0,8,0,13,1,63
+Python,3,44,0,1,10,9,10,1,78
+All,75,161,29,10,31,14,30,2,352

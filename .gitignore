@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project specific
+*.log
+
+# Excluded data files
+[External] Tencent Model Evals Codebench ++ Dec_16_2025 - new format.xlsx
+Hunyuan_2.0_Evaluation_Report_Final.docx
+Hunyuan_2.0_Evaluation_Report_Updated_v1.docx
